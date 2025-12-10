@@ -219,9 +219,9 @@ const HomePage = () => {
   ];
 
   const testimonials = [
-    { name: 'Priya Sharma', role: 'Software Engineer', text: 'MoneyManager helped me save ₹50,000 in just 6 months!', rating: 5 },
-    { name: 'Rahul Verma', role: 'Business Owner', text: 'The bill tracking feature is a game-changer for my business.', rating: 5 },
-    { name: 'Anjali Singh', role: 'Student', text: 'Perfect for managing my monthly expenses and savings.', rating: 5 }
+    { name: 'Yogita Mam', role: 'Software Engineer', text: 'MoneyManager helped me save ₹50,000 in just 6 months!', rating: 5 },
+    { name: 'Priti Mam', role: 'Business Owner', text: 'The bill tracking feature is a game-changer for my business.', rating: 5 },
+    { name: 'Anu Mam ', role: 'Software Developer', text: 'Perfect for managing my monthly expenses and savings.', rating: 5 }
   ];
 
   return (
